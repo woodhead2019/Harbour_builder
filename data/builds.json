@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T23:40:29Z",
-  "upstream_sha": "f363d963a7ec7c2927efe1801fede7e31f774a64",
+  "generated_at": "2026-12-23T04:58:10Z",
+  "upstream_sha": "8d66134aa9f5d554c369c47714d96691eef41232",
   "last_built_sha": "f363d963a7ec7c2927efe1801fede7e31f774a64",
-  "just_dispatched": false,
+  "just_dispatched": true,
   "repo_stars": 0,
   "total_downloads": 37,
   "releases_count": 2,
@@ -10,28 +10,28 @@
     {
       "file": "harbour_bcc_32.yml",
       "run": {
-        "id": 38442833520,
-        "run_number": 16,
+        "id": 51251636108,
+        "run_number": 17,
         "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442833520",
-        "updated_at": "2026-10-13T17:59:47Z",
-        "created_at": "2026-10-13T17:57:23Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "conclusion": "failure",
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251636108",
+        "updated_at": "2026-12-23T04:58:00Z",
+        "created_at": "2026-12-23T04:57:34Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_bcc_64.yml",
       "run": {
-        "id": 38442837063,
-        "run_number": 5,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442837063",
-        "updated_at": "2026-10-13T18:02:52Z",
-        "created_at": "2026-10-13T17:57:25Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251639353,
+        "run_number": 6,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251639353",
+        "updated_at": "2026-12-23T04:57:39Z",
+        "created_at": "2026-12-23T04:57:35Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
@@ -46,271 +46,279 @@
     {
       "file": "harbour_clang_32.yml",
       "run": {
-        "id": 38442840742,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442840742",
-        "updated_at": "2026-10-13T18:15:50Z",
-        "created_at": "2026-10-13T17:57:27Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251642406,
+        "run_number": 4,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251642406",
+        "updated_at": "2026-12-23T04:57:39Z",
+        "created_at": "2026-12-23T04:57:36Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_clang_64.yml",
       "run": {
-        "id": 38442845017,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442845017",
-        "updated_at": "2026-10-13T18:15:15Z",
-        "created_at": "2026-10-13T17:57:29Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251645667,
+        "run_number": 4,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251645667",
+        "updated_at": "2026-12-23T04:57:42Z",
+        "created_at": "2026-12-23T04:57:38Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_zig_32.yml",
       "run": {
-        "id": 38442849020,
-        "run_number": 2,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442849020",
-        "updated_at": "2026-10-13T18:11:14Z",
-        "created_at": "2026-10-13T17:57:31Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251648596,
+        "run_number": 3,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251648596",
+        "updated_at": "2026-12-23T04:57:42Z",
+        "created_at": "2026-12-23T04:57:39Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_zig_64.yml",
       "run": {
-        "id": 38442853191,
-        "run_number": 2,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442853191",
-        "updated_at": "2026-10-13T18:14:12Z",
-        "created_at": "2026-10-13T17:57:32Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251651505,
+        "run_number": 3,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251651505",
+        "updated_at": "2026-12-23T04:57:44Z",
+        "created_at": "2026-12-23T04:57:40Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_darwin_osx.yml",
       "run": {
-        "id": 38442856981,
-        "run_number": 6,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442856981",
-        "updated_at": "2026-10-13T18:00:19Z",
-        "created_at": "2026-10-13T17:57:34Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251654305,
+        "run_number": 7,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251654305",
+        "updated_at": "2026-12-23T04:57:41Z",
+        "created_at": "2026-12-23T04:57:41Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_darwin_osx_x86.yml",
       "run": {
-        "id": 38442861245,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442861245",
-        "updated_at": "2026-10-13T18:04:51Z",
-        "created_at": "2026-10-13T17:57:36Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251657706,
+        "run_number": 4,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251657706",
+        "updated_at": "2026-12-23T04:57:49Z",
+        "created_at": "2026-12-23T04:57:43Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_mingw_32.yml",
       "run": {
-        "id": 38442866065,
-        "run_number": 6,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442866065",
-        "updated_at": "2026-10-13T18:06:51Z",
-        "created_at": "2026-10-13T17:57:38Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251660947,
+        "run_number": 7,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251660947",
+        "updated_at": "2026-12-23T04:57:48Z",
+        "created_at": "2026-12-23T04:57:44Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_mingw_64.yml",
       "run": {
-        "id": 38442870514,
-        "run_number": 4,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442870514",
-        "updated_at": "2026-10-13T18:09:32Z",
-        "created_at": "2026-10-13T17:57:40Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251663924,
+        "run_number": 5,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251663924",
+        "updated_at": "2026-12-23T04:57:49Z",
+        "created_at": "2026-12-23T04:57:45Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_msvc_32.yml",
       "run": {
-        "id": 38442874377,
-        "run_number": 10,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442874377",
-        "updated_at": "2026-10-13T18:06:47Z",
-        "created_at": "2026-10-13T17:57:42Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251666950,
+        "run_number": 11,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251666950",
+        "updated_at": "2026-12-23T04:57:51Z",
+        "created_at": "2026-12-23T04:57:47Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_msvc_64.yml",
       "run": {
-        "id": 38442878216,
-        "run_number": 6,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442878216",
-        "updated_at": "2026-10-13T18:04:39Z",
-        "created_at": "2026-10-13T17:57:44Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251670171,
+        "run_number": 7,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251670171",
+        "updated_at": "2026-12-23T04:57:52Z",
+        "created_at": "2026-12-23T04:57:48Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_watcom.yml",
       "run": {
-        "id": 38442882115,
-        "run_number": 2,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442882115",
-        "updated_at": "2026-10-13T17:59:41Z",
-        "created_at": "2026-10-13T17:57:45Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251673313,
+        "run_number": 3,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251673313",
+        "updated_at": "2026-12-23T04:57:54Z",
+        "created_at": "2026-12-23T04:57:49Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_ubuntu_64.yml",
       "run": {
-        "id": 38442885459,
-        "run_number": 6,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442885459",
-        "updated_at": "2026-10-13T18:03:01Z",
-        "created_at": "2026-10-13T17:57:47Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251676352,
+        "run_number": 7,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251676352",
+        "updated_at": "2026-12-23T04:57:59Z",
+        "created_at": "2026-12-23T04:57:51Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_ubuntu_arm64.yml",
       "run": {
-        "id": 38442889183,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442889183",
-        "updated_at": "2026-10-13T18:03:23Z",
-        "created_at": "2026-10-13T17:57:49Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251679532,
+        "run_number": 4,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251679532",
+        "updated_at": "2026-12-23T04:57:58Z",
+        "created_at": "2026-12-23T04:57:52Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_win64_ADS_msvc.yml",
       "run": {
-        "id": 38442893869,
-        "run_number": 6,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442893869",
-        "updated_at": "2026-10-13T18:07:55Z",
-        "created_at": "2026-10-13T17:57:51Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251682086,
+        "run_number": 7,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251682086",
+        "updated_at": "2026-12-23T04:57:57Z",
+        "created_at": "2026-12-23T04:57:53Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_win64_msvc.yml",
       "run": {
-        "id": 38442897824,
-        "run_number": 5,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442897824",
-        "updated_at": "2026-10-13T18:12:20Z",
-        "created_at": "2026-10-13T17:57:53Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251684242,
+        "run_number": 6,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251684242",
+        "updated_at": "2026-12-23T04:57:58Z",
+        "created_at": "2026-12-23T04:57:55Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_win_arm_msvc.yml",
       "run": {
-        "id": 38442901832,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442901832",
-        "updated_at": "2026-10-13T18:04:30Z",
-        "created_at": "2026-10-13T17:57:55Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251686754,
+        "run_number": 4,
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251686754",
+        "updated_at": "2026-12-23T04:58:00Z",
+        "created_at": "2026-12-23T04:57:56Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_android_ndk.yml",
       "run": {
-        "id": 38442906348,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442906348",
-        "updated_at": "2026-10-13T18:09:51Z",
-        "created_at": "2026-10-13T17:57:56Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251691131,
+        "run_number": 4,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251691131",
+        "updated_at": "2026-12-23T04:57:57Z",
+        "created_at": "2026-12-23T04:57:57Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_ios.yml",
       "run": {
-        "id": 38442910201,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442910201",
-        "updated_at": "2026-10-13T18:03:28Z",
-        "created_at": "2026-10-13T17:57:58Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251694874,
+        "run_number": 4,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251694874",
+        "updated_at": "2026-12-23T04:57:59Z",
+        "created_at": "2026-12-23T04:57:59Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     },
     {
       "file": "harbour_freebsd.yml",
       "run": {
-        "id": 38442915171,
-        "run_number": 3,
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/38442915171",
-        "updated_at": "2026-10-13T18:08:47Z",
-        "created_at": "2026-10-13T17:58:00Z",
-        "head_sha": "51d41c57b2b5b64272fc878244bbbc87ac6579b8",
+        "id": 51251698328,
+        "run_number": 4,
+        "status": "queued",
+        "conclusion": null,
+        "html_url": "https://github.com/woodhead2019/Harbour_builder/actions/runs/51251698328",
+        "updated_at": "2026-12-23T04:58:00Z",
+        "created_at": "2026-12-23T04:58:00Z",
+        "head_sha": "fe5e49741c4eeaf51c862492657bf0a1511511e9",
         "run_attempt": 1
       }
     }
   ],
   "recent_commits": [
+    {
+      "author": "alcz",
+      "date": "2026-12-22T23:42:12Z",
+      "html_url": "https://github.com/harbour/core/commit/8d66134aa9f5d554c369c47714d96691eef41232",
+      "sha": "8d66134aa9f5d554c369c47714d96691eef41232",
+      "short_sha": "8d66134",
+      "subject": "2026-12-23 00:42 UTC+0100 Aleksander Czajczynski (hb fki.pl)"
+    },
     {
       "author": "druzus",
       "date": "2026-12-22T05:51:30Z",
@@ -382,14 +390,6 @@
       "sha": "23b97c0e06b1c7528aeb1cb846ff71782c104100",
       "short_sha": "23b97c0",
       "subject": "2026-12-08 20:33 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
-    },
-    {
-      "author": "druzus",
-      "date": "2026-12-08T17:55:20Z",
-      "html_url": "https://github.com/harbour/core/commit/f2afff20de73da8f2aeee8832641984766bac46c",
-      "sha": "f2afff20de73da8f2aeee8832641984766bac46c",
-      "short_sha": "f2afff2",
-      "subject": "2026-12-08 18:55 UTC+0100 Przemyslaw Czerpak (druzus/at/sen.waw.pl)"
     }
   ]
 }
